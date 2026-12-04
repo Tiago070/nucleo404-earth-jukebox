@@ -2,7 +2,9 @@
 
 **Dados da Terra para ouvir e sentir.** O Ecos da Terra transforma visualizações oficiais da NASA em som, voz e vibração. Com ele, pessoas cegas ou com baixa visão exploram os mesmos dados científicos que aparecem na tela.
 
-Equipe **Núcleo404** · NASA Space Apps Challenge 2026
+Equipe **Núcleo404** · NASA Space Apps Challenge 2026 · 🏆 **Global Nominee**
+
+**[▶ Abrir o app](https://tiago070.github.io/nucleo404-earth-jukebox/)** · **[🎬 Vídeo de demonstração (EN)](https://tiago070.github.io/nucleo404-earth-jukebox/ecos-da-terra-demo-en.mp4)** · **[📊 Pitch](https://tiago070.github.io/nucleo404-earth-jukebox/ecos-da-terra-pitch.html)** · **[📄 Licença MIT](LICENSE)**
 
 ![Tela principal do Ecos da Terra: mapa de aerossóis da NASA, com o ponto sob o cursor descrito como poeira mineral do Saara](docs/img/01-tela-principal.jpg)
 
@@ -575,6 +577,9 @@ Os sons podem ser sintetizados (sem arquivos, coerente com o app de arquivo úni
 .
 ├── index.html                       # o app inteiro (HTML + CSS + JS + 4 imagens em base64)
 ├── README.md                        # este documento
+├── LICENSE                          # licença MIT do código
+├── ecos-da-terra-pitch.html         # apresentação (pitch)
+├── ecos-da-terra-demo-en.mp4        # vídeo de demonstração (EN)
 ├── Aerosols_2025-08-19T20_00_00_1920x1080.png              # originais da NASA SVS (referência)
 ├── nightlights_flat_series_and_change_wZooms_13_EIC.02599_print.jpg
 ├── iss_lightning_preview.jpg
@@ -631,7 +636,7 @@ Os dados científicos pertencem à NASA, e o uso das imagens segue as diretrizes
 
 ### Licença do código
 
-Defina a licença antes de publicar. Sugestão: **MIT** para o código do Ecos da Terra, mantendo os créditos da NASA e as licenças das bibliotecas de terceiros.
+O código do Ecos da Terra está sob a [licença MIT](LICENSE). Os créditos da NASA e as licenças das bibliotecas de terceiros, listados acima, continuam valendo para esses materiais.
 
 ---
 
